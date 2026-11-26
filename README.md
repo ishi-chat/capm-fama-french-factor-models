@@ -1,4 +1,4 @@
-# CAPM vs Fama-French: Factor Models for U.S. Equities
+# CAPM vs Fama-French: Factor Models for U.S. Equities 2010-2019
 
 Do four large U.S.-listed stocks earn returns beyond what their systematic risk explains? This project estimates the **CAPM**, the **Fama-French three-factor (FF3)** and the **Fama-French five-factor (FF5)** models on monthly data from January 2010 to December 2019, tests the regression assumptions, checks robustness across sub-periods, and turns the results into investment recommendations by investor risk profile.
 
